@@ -14,6 +14,8 @@ Kelas: Machine Learning D
 Proyek ini dibuat untuk memenuhi Ujian Akhir Praktikum Machine Learning.
 Tema: **Technology**. Jenis data: **teks**. Tugas: **klasifikasi biner** (Asli atau Hoaks).
 
+Link Web : https://fakenewsclassification-ug9iwtrsah4tfh3eb6nbtt.streamlit.app/ 
+
 ## Daftar Isi
 1. [Deskripsi Proyek](#1-deskripsi-proyek)
 2. [Dataset](#2-dataset)
@@ -22,11 +24,10 @@ Tema: **Technology**. Jenis data: **teks**. Tugas: **klasifikasi biner** (Asli a
 5. [Fitur Web](#5-fitur-web)
 6. [Instalasi](#6-instalasi)
 7. [Cara Menjalankan](#7-cara-menjalankan)
-8. [Live Demo dan Deployment](#8-live-demo-dan-deployment)
-9. [Struktur Proyek](#9-struktur-proyek)
-10. [Teknologi](#10-teknologi)
-11. [Batasan dan Pengembangan Lanjutan](#11-batasan-dan-pengembangan-lanjutan)
-12. [Referensi](#12-referensi)
+8. [Struktur Proyek](#9-struktur-proyek)
+9. [Teknologi](#10-teknologi)
+10. [Batasan dan Pengembangan Lanjutan](#11-batasan-dan-pengembangan-lanjutan)
+11. [Referensi](#12-referensi)
 
 ---
 
