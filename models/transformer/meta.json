@@ -1,0 +1,1 @@
+{"arch": "transformer", "max_len": 300, "cfg": {"d_model": 128, "nhead": 4, "ff": 256, "layers": 2, "dropout": 0.2}}
